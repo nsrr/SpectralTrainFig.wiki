@@ -13,7 +13,6 @@ Despite comprehensive testing and validation of *SpectralTrainFig's* automatic a
 <a name="densityspectra"></a>
 
 #### *Density Spectra* Results
----
 
 The Density Spectra is a visual representation of a lead’s power distribution across all bins for the entire study.  A typical Density Spectra should present with:
 
@@ -69,7 +68,6 @@ The following density spectra are representative of bad data that should be remo
 <a name="spectrogram"></a>
 
 #### *EEG Power Density Spectrogram* Results
----
 
 The EEG Power Density Spectrogram represents each signal’s frequency distribution as a function of time. All vertical white bands represent epochs marked as artifact that were removed from analysis and reporting and can be ignored. Horizontal white bands at 12 and 15Hz mark the sleep spindle frequency range for easier visualization. A pt’s EEG Power Density Spectrogram is more difficult to use for visual adjudication due to subtleties in its presentation, but should contain some expected elements to aid in adjudication as well as several clear indicators of artifact.
 
@@ -86,7 +84,6 @@ The EEG Power Density Spectrogram represents each signal’s frequency distribut
 <a name="SWA"></a>
 
 #### *SWA (Slow Wave Activity) log10 Density* Results
----
 
 The SWA log10 Density represents signal density in the 0.5-4.5Hz range as a function of time. The SWA log10 Density is best used to recognize possible low frequency artifact rising from issues such as loose leads or sweat. Physiological SWA density should generally fall in the 2.5-4.0 uV2/Hz range (increasing to 3.0-5.0 uV2/Hz for children) with artifacts rising above this range and plateauing in the 3.5-5.5 range. SWA may (but cannot be expected to) follow a clean distribution during stage 3 sleep with all increases in SWA density during stage 3. Using SWA log10 Density for adjudication includes:
 
@@ -102,7 +99,6 @@ The SWA log10 Density represents signal density in the 0.5-4.5Hz range as a func
 <a name="hypnogram"></a>
 
 ####  *Hypnogram* Results
----
 
 The Hypnogram is an essential representation of the sleep stages as a function of time. By itself the Hypnogram cannot be used to verify spectral results, but is critical when combined with the Density Spectra, EEG Power Density Spectrogram and SWA log10 Density.  The Hypnogram can be used during adjudication to aid in:
 
@@ -117,9 +113,8 @@ The Hypnogram is an essential representation of the sleep stages as a function o
 <a name="clean"></a>
 
 ### Spectral Adjudication Summary Example
----
 
-![Clean Spectral Results Example](:images_path:/clean-results-breakdown.png) 
+![Clean Spectral Results Example](https://sleepdata.org/image/2bwD9e)
 
 The above *Spectral Adjudication Summary Sheet* shows an example of relatively clean *SpectralTrainFig* results.  Using the data in these plots it can be inferred that this pt’s PSG contained:
 
@@ -145,7 +140,7 @@ During adjudication the most common causes for poor spectral analysis results fe
 
 ##### Slow Artifacts: Loose Leads and Sweating
 
-![Slow Artifacts](:images_path:/sw-artifact-breakdown.png) 
+![Slow Artifacts](https://sleepdata.org/image/Zeg3je)
 
 The most common reason to see artificial slow wave activity in results is lead popping (1). The occasional electrode pop will be caught by automatic artifact detection, but periods of sustained popping and loose leads can be included in results. "Sweat sway” artifact can also manifest as erroneous SWA but is much less common than lead popping.  This may be attributed to sweat sway typically affecting shorter periods of the recording with amplitudes closer to true SWA.
 
@@ -157,7 +152,7 @@ The most common reason to see artificial slow wave activity in results is lead p
 
 ##### Fast Artifacts: Muscle and Electrical Interference
 
-![Fast Artifacts](:images_path:/electrical-artifact-breakdown.png) 
+![Fast Artifacts](https://sleepdata.org/image/wbmABb)
 
 Muscle artifact and electrical interference both require a lead to become loose or broken that then records activity at a much higher frequency than physiological EEG activity. On the pt’s raw EEG these artifacts typically resemble 50/60Hz or alpha activity due to a very consistent rate, amplitude, and waveform (1). A clean 60Hz signal would not be visible in the *Adjudication Summary Sheet* because it occurs outside the range of interest (0.5-20 Hz), but will be observable in results when the electrical signal is the combination of several slower component frequencies called harmonics.
 
@@ -167,7 +162,7 @@ Muscle artifact and electrical interference both require a lead to become loose 
 
 ##### ECG Artifacts
 
-![ECG Artifacts](:images_path:/ECG-artifact-breakdown.png)
+![ECG Artifacts](https://sleepdata.org/image/1nryge)
 
 ECG artifact is very common in overnight, and especially unattended PSGs and occurs with varying intensities. Due to its chronic, repetitive nature ECG artifact is not removed through automatic artifact detection.  For many recordings with ECG artifact flagging every epoch containing this artifact for exclusion is impractical and could render the entire study flagged for removal. While minor ECG artifact will blend in cleanly with most results there are still visual clues that denote extreme ECG bleed.
 
@@ -185,4 +180,4 @@ ECG artifact is very common in overnight, and especially unattended PSGs and occ
 
 *	ECG artifact occurring only during REM sleep is a common variation affecting by lead placement and ppt physiology.  Due to the loss of muscle tone and (generally) lower amplitude EEG background ECG spikes that did not affect the spectrum during NREM can become noticeable during REM results, especially in studies with limited REM time (4).
 
-![ECG Artifact Examples](:images_path:/ECG-artifact-examples.png)
+![ECG Artifact Examples](https://sleepdata.org/image/RnQKXb)
