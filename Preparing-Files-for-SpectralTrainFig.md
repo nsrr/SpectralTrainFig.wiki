@@ -1,4 +1,4 @@
-This section lists several step by step guides for preparing your EDF and XML files for spectral analysis with *SpectralTrainFig*. It covers standardizing file naming, generating summary files and editing signal labels.  These processes will not guarantee that all files will run succesfully, but are necessary steps to prepare files before troubleshooting further issues. Detailed troubleshooting information available [here](:pages_path:/spectral-trouble.md)  
+This section lists several step by step guides for preparing your EDF and XML files for spectral analysis with *SpectralTrainFig*. It covers standardizing file naming, generating summary files and editing signal labels.  These processes will not guarantee that all files will run successfully, but are necessary steps to prepare files before troubleshooting further issues. Detailed troubleshooting information available [here](https://github.com/nsrr/SpectralTrainFig/wiki/Troubleshooting-EDF-XML-Errors)  
 
 [Generate Dataset Summaries with *BlockEdfSummarizeFig*](#BlockEdfSummarizeFig)  
 [*BlockEdfSummarizeFig* Results](#Results)  
@@ -47,7 +47,6 @@ Running *BlockEdfSummarizeFig* will generate three Excel files containing descri
 
 <a name="Results"></a>
 
----
 ##### *BlockEdfSummarizeFig* Results  
 The *Generate Summary* buttons in *BlockEdfSummarizeFig* will output the following Excel files used in file preparation and troubleshooting:  
 
@@ -68,7 +67,6 @@ Generates an .xlsx document with the suffix *SignalLabelSummary* that lists each
 
 <a name="Translator"></a>
 
----
 ##### Editing Signal Labels with *EDF Editor and Annotation Translator*
 
 1. Launch *EDF Editor and Annotation Translator* (available [here](https://github.com/nsrr/edf-editor-translator/releases) and use *Ctrl+N* to start a new *Task*.
