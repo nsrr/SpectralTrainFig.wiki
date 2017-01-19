@@ -14,4 +14,4 @@ This example shows how the SWA plot can also be used to identify studies with ex
 
 ![Fast Artifacts on the SWA plot Example](https://sleepdata.org/image/De0L2e)
 
-[Return to Spectral Results Adjudication](:pages_path:/spectral-adjudication.md)
+[Return to Spectral Results Adjudication](https://github.com/nsrr/SpectralTrainFig/wiki/SpectralTrainFig-Results-Adjudication)
