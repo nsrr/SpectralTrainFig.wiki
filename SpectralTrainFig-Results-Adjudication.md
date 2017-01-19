@@ -79,7 +79,7 @@ The EEG Power Density Spectrogram represents each signal’s frequency distribut
 
 4.	Most participants will show a noticeable density increase (changing from dark blue to light blue) in the theta and sigma bands due to the predominance of stage 2 sleep and its hallmarks.  This will appear as one or two lighter horizontal stripes that stick out against the background.  When these bands may be indicative of artifact are when there are numerous, thin stripes covering some or all of the frequency range.  This is indicative of electrical artifact or ECG bleed with location varying based on lead placement, BPM, HRV, QRS complexes and when/where leads become loose or broken. 
 
-[Spectrogram examples available here.](:pages_path:/spectrogram-examples.md) 
+[Spectrogram examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Spectrogram-Examples) 
 
 <a name="SWA"></a>
 
@@ -94,7 +94,7 @@ The SWA log10 Density represents signal density in the 0.5-4.5Hz range as a func
 
 3. Even if all periods of SWA do line up with scored stage 3 sleep these plateaus should present similar densities. If there are periods of sustained SWA whose density varies by over one order of magnitude (i.e plateaus at 3.0 and 4.5 uV2/Hz) it is typically indicative of artifact during one or both periods of SWA and is worth further inspection or removal from he dataset.
 
-[SWA & Hypnogram examples available here.](:pages_path:/hypnogram-swa-examples.md)
+[SWA & Hypnogram examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Hypnogram-&-SWA-Examples)
 
 <a name="hypnogram"></a>
 
@@ -108,7 +108,7 @@ The Hypnogram is an essential representation of the sleep stages as a function o
 
 3. Verify sleep/wake periods in order to aid in reviewing studies with very busy frequency spectrograms and numerous artifacts caused by extremely fragmented sleep.  All periods scored as wake on the Hypnogram will be removed from analysis and the resulting Density Spectra and bin density summaries, but will be left in the EEG Power Density Spectrogram.
 
-[SWA & Hypnogram examples available here.](:pages_path:/hypnogram-swa-examples.md)
+[SWA & Hypnogram examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Hypnogram-&-SWA-Examples)
 
 <a name="clean"></a>
 
