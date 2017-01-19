@@ -2,9 +2,9 @@ Once files are prepared for analysis running SpectralTrainFig is a straightforwa
 
 ##### SpectralTrainFig Description Settings
 
-1.	Check that all EDF and XML pairs share the same file name and all EDFs and XMLs use the same file extensions.  A tutorial for standardizing file extensions using Ant Renamer is available [here](:pages_path:/edf-xml-prep.md).
+1.	Check that all EDF and XML pairs share the same file name and all EDFs and XMLs use the same file extensions.  A tutorial for standardizing file extensions using Ant Renamer is available [here](https://github.com/nsrr/SpectralTrainFig/wiki/Preparing-Files-for-SpectralTrainFig).
 
-2.	Check all EDFs and XMLs for errors that would prevent spectral analysis.  This includes conflicting signal labels, bad sleep staging, and improperly formatted XML files among other things.  Step by step tutorials for generating dataset summaries using BlockEdfSummarizeFig and troubleshooting EDF and XML errors are available [here](:pages_path:/edf-xml-prep.md).
+2.	Check all EDFs and XMLs for errors that would prevent spectral analysis.  This includes conflicting signal labels, bad sleep staging, and improperly formatted XML files among other things.  Step by step tutorials for generating dataset summaries using BlockEdfSummarizeFig and troubleshooting EDF and XML errors are available [here](https://github.com/nsrr/SpectralTrainFig/wiki/Preparing-Files-for-SpectralTrainFig).
 
 3.	Under the *APPS* tab in MATLAB click the icon for *SpectralTrainFig* to launch the MATLAB application.
 
@@ -58,7 +58,7 @@ Slow Oscillations|Delta|Theta|Alpha|Sigma (All)|Sigma (Slow)|Sigma (Fast)|Beta
 
 2.	*Go (all)* will begin running spectral analysis on all studies in your *Data Folder* and any subfolders. This process is very memory intensive and will effectively lock-up the computer during spectral analysis.  Do not attempt to open any of the resulting Excel or PowerPoint files until processing has completed on all studies.
 
-3.	Upon succesful analysis SpectralTrainFig will output a PowerPoint slideshow of the results and begin analyzing the next study.
+3.	Upon successful analysis SpectralTrainFig will output a PowerPoint slideshow of the results and begin analyzing the next study.
 
 4.	At the end of processing (whether by success or by error) two new files will be generated in the *Result Folder*: *FileList.xlsx* and *FileListWithCheck.xlsx*.  If spectral analysis terminated early due to error these files can be used to help with troubleshooting.
 
