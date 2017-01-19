@@ -82,11 +82,3 @@ Generates an .xlsx document with the suffix *SignalLabelSummary* that lists each
 5. *Ctrl+F6*  will *Apply Signal Template*.  If no other changes have been made *EDF Header Editor* will default to your new template file (*untitled.esa* unless renamed) and select all EDF files in the *Task*.  Select the EDF files to be edited and click *apply* to batch edit signal labels.
 
 6. *Ctrl+F5*  saves all changes to the EDF signal labels and exit *EDF Editor and Translator*.
-
-
-##### Jump to Another Section:
-* [Overview of SpectralTrainFig](:pages_path:/README.md)
-* [Troubleshooting EDF/XML Errors](:pages_path:/spectral-trouble.md)
-* [Running SpectralTrainFig](:pages_path:/run-spectral.md)
-* [SpectralTrainFig Results](:pages_path:/spectral-results.md)
-* [SpectralTrainFig Results Adjudication](:pages_path:/spectral-adjudication.md)
