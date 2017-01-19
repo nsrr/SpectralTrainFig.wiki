@@ -2,9 +2,9 @@ Various errors can impede spectral analysis but many can be avoided with thoroug
 
 *Note: This is not an exhaustive list of possible errors and represents only the most common problems encountered during the development of SpectralTrainFig.*
 
-[Troubleshooting using *HeaderSignalSummary*](#HeaderSignalSummary)
-[Troubleshooting using *XML_Summary*](#XML_Summary)
-[Troubleshooting using MATLAB Errors](#MATLAB)
+- [Troubleshooting using *HeaderSignalSummary*](#HeaderSignalSummary)
+- [Troubleshooting using *XML_Summary*](#XML_Summary)
+- [Troubleshooting using MATLAB Errors](#MATLAB)
 
 
 ### File Naming and Organization
