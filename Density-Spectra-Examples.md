@@ -30,4 +30,4 @@ This final density spectra is an example of a study containing both ECG and elec
 
 ![Combined ECG and Electrical Artifact Example](:images_path:/ecg-and-electrical-artifact-density-spectra.png)  
 
-[Return to Spectral Results Adjudication](:pages_path:/spectral-adjudication.md)
+[Return to Spectral Results Adjudication](https://github.com/nsrr/SpectralTrainFig/wiki/SpectralTrainFig-Results-Adjudication)
