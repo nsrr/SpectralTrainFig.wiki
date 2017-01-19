@@ -26,11 +26,3 @@ A MATLAB App installer is available for *SpectralTrainFig*  at [MATLAB File Exch
 * EDF identity headers, EDF signal headers and XML files free from error.
 * EDF files with clean EEG data and an accompanying XML containing scored sleep.
 *Note: only Compumedics-formatted XMLs are currently supported by SpectralTrainFig.*
-
-##### Jump to Another Section:
-
-* [Preparing EDF/XML files for SpectralTrainFig](:pages_path:/edf-xml-prep.md)
-* [Troubleshooting EDF/XML Errors](:pages_path:/spectral-trouble.md)
-* [Running SpectralTrainFig](:pages_path:/run-spectral.md)
-* [SpectralTrainFig Results](:pages_path:/spectral-results.md)
-* [SpectralTrainFig Results Adjudication](:pages_path:/spectral-adjudication.md)
