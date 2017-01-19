@@ -63,7 +63,7 @@ The following density spectra are representative of bad data that should be remo
 
 4.	Clusters of short spikes with waxing/waning amplitude occurring in groups along the density spectra.  This artifact has been noted in studies containing electrical artifact but is most commonly assosciated with ECG artifact and can be affected by the pt’s BPM, HRV and length of QRS complexes. As a result of these variations spikes can occur across most of a pt’s density spectra. In general, spiking in the delta-alpha bands is indicative of wide complex ECG bleed and sigma-beta bands indicative of narrow complex ECG bleed.  This can typically be verified by the presence of horizonal striping on the pt’s EEG Power Density Spectrogram.
 
-[Density Spectra examples available here.](:pages_path:/density-spectra-examples.md) 
+[Density Spectra examples available here.](https://github.com/nsrr/SpectralTrainFig/wiki/Density-Spectra-Examples) 
 
 <a name="spectrogram"></a>
 
